@@ -85,3 +85,8 @@
 - [x] "내가 아는 단축키" 표시/숨기기 기능.
 - [x] Excel, Google Sheets, Markdown, Google Search, Windows, AutoCAD, Claude Code, Terminal, GitHub 페이지 구축.
 - [x] 실시간 검색 및 인쇄 최적화.
+
+## 휴대폰 홈 화면 아이콘 (2026-12-11)
+
+- [x] personal-shortcut-cheatsheet: 홈 화면 아이콘·manifest 연결 및 파일 규격 검사
+- [ ] 운영 배포 후 아이콘 응답 확인 및 실제 휴대폰 설치 확인
