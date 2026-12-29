@@ -1,5 +1,9 @@
 # TODO
 
+## 프로젝트 실행 방법
+
+- [x] R8-29 | VS Code에서 프로젝트를 실행하는 방법과 막힐 때 해결법 추가 | js/terminal.js, README.md | 증거: Edge 1440px·390px에서 카드 2개·15개 항목 표시, 검색 및 가로 넘침 없음 확인
+
 ## 눈금선·경로 복사 항목 반영
 
 - [x] R8-27 | Excel·Google Sheets 눈금선 표시/숨기기 추가 | js/app.js, js/sheets.js, md/ | 증거: Edge 1440px·390px에서 표시·검색 및 가로 넘침 없음 확인

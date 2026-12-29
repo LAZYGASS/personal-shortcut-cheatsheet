@@ -1,5 +1,11 @@
 # 작업 기록
 
+## 2026-12-29 — VS Code 프로젝트 실행 방법 추가
+
+- Terminal 페이지 맨 위에 "프로젝트 실행 (VS Code · npm)" 11개와 "프로젝트 실행이 안 될 때" 4개 항목을 추가하고 README 소개를 갱신했다. 폴더에 있는 파일(package.json, pnpm-lock.yaml, index.html, requirements.txt)로 실행 명령을 고르게 했다.
+- 검증: JS 문법 검사, Edge 1440px·390px에서 표시·검색·가로 넘침 없음·JS 예외 없음 확인.
+- 남은 문제: 기존 Terminal 항목 중 키가 <file>·<dir>처럼 꺾쇠로 적힌 것은 HTML 태그로 해석되어 빈 칸으로 보인다. 이번 범위가 아니라 수정하지 않았다.
+
 ## 2026-12-29 — 눈금선·경로 복사 항목 반영
 
 - 2026-07-06에 stash로 보관한 변경 중 현재 버전에 없던 4개 항목을 화면 데이터와 원본 Markdown에 반영했다: Excel 눈금선(Alt → W → V → G), Google Sheets 눈금선(보기 > 표시 > 눈금선), Windows 탐색기 경로 복사(Ctrl + Shift + C), Win + 1~9 설명 문구.

@@ -22,7 +22,7 @@
 | PowerPoint | 프레젠테이션 편집 단축키 |
 | XG5000 | PLC 편집 단축키, F0099·F009B 플래그 및 S000.00 스텝 메모 |
 | Claude Code | Claude Code CLI 단축키 (한국어) |
-| Terminal | 터미널/셸 단축키 |
+| Terminal | 터미널/셸 명령어, VS Code에서 npm 등으로 프로젝트 실행하는 방법 |
 | GitHub | Git / GitHub 사용법 |
 
 ## ✨ 기능 (Features)

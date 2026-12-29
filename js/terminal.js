@@ -3,6 +3,36 @@
 
 const shortcuts = [
     {
+        // 프로젝트마다 실행 명령이 달라 폴더에 있는 파일을 보고 고를 수 있게 정리했다.
+        category: "프로젝트 실행 (VS Code · npm)",
+        color: "#16A34A",
+        icon: "▶️",
+        items: [
+            { desc: "폴더 열기 (package.json이 있는 폴더)", keys: ["Ctrl+K", "Ctrl+O"] },
+            { desc: "VS Code 터미널 열기/닫기", keys: ["Ctrl", "`"] },
+            { desc: "앱이 하위 폴더에 있으면 이동", keys: ["cd", "폴더명"] },
+            { desc: "쓸 수 있는 실행 명령 목록", keys: ["npm", "run"] },
+            { desc: "패키지 설치 (처음 한 번, node_modules가 없을 때)", keys: ["npm", "install"] },
+            { desc: "개발용으로 실행 (dev가 있을 때)", keys: ["npm", "run", "dev"] },
+            { desc: "실행 (dev 없이 start만 있을 때)", keys: ["npm", "start"] },
+            { desc: "실행 (pnpm-lock.yaml이 있을 때)", keys: ["pnpm", "dev"] },
+            { desc: "실행 (index.html만 있을 때)", keys: ["start", ".\\index.html"] },
+            { desc: "터미널에 나온 localhost 주소 열기", keys: ["Ctrl", "클릭"] },
+            { desc: "실행 중인 프로그램 끝내기", keys: ["Ctrl", "C"] }
+        ]
+    },
+    {
+        category: "프로젝트 실행이 안 될 때 (Troubleshooting)",
+        color: "#EA580C",
+        icon: "🩹",
+        items: [
+            { desc: "\"스크립트를 실행할 수 없습니다\" 오류", keys: ["npm.cmd", "run", "dev"] },
+            { desc: "환경설정 만들기 (없을 때만)", keys: ["copy", ".env.example", ".env.local"] },
+            { desc: "실제 DB에 연결돼 있으면 내 PC에서 실행해도 실제 데이터가 바뀜 ⚠️ 연결 정보 확인", keys: [".env.local"] },
+            { desc: "Python 앱(requirements.txt)은 실행 명령을 문서에서 확인", keys: ["README.md"] }
+        ]
+    },
+    {
         category: "탐색 (Navigation)",
         color: "#2563EB",
         icon: "🧭",
