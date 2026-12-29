@@ -4,7 +4,7 @@
 personal-shortcut-cheatsheet/
 ├─ .claude/                      # 로컬 도구 설정 (Git 제외)
 ├─ css/                          # style.css 공통 스타일, symbols.css 특수문자 스타일
-├─ html/                         # 치트시트 HTML 16개
+├─ html/                         # 치트시트 HTML 17개
 ├─ js/                           # 데이터·화면 렌더링·검색·즐겨찾기 등
 ├─ md/                           # 참고 원본·번역·라이선스
 ├─ scripts/

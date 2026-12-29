@@ -1,5 +1,10 @@
 # TODO
 
+## AI 프롬프트
+
+- [x] R8-30 | 단축 프롬프트 100개 저장, 화면에는 추천 5개만 표시 | html/prompts.html, js/prompts.js, md/prompts.md | 증거: Edge 1440px·390px에서 첫 화면 5개, 접힌 100개 검색·펼침 유지·즐겨찾기 확인
+- [x] R8-31 | 모든 페이지 메뉴에 AI 프롬프트 연결 | html/ | 증거: HTML 17개 메뉴 링크 검사
+
 ## 프로젝트 실행 방법
 
 - [x] R8-29 | VS Code에서 프로젝트를 실행하는 방법과 막힐 때 해결법 추가 | js/terminal.js, README.md | 증거: Edge 1440px·390px에서 카드 2개·15개 항목 표시, 검색 및 가로 넘침 없음 확인

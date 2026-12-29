@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 프롬프트 | 단축 프롬프트 100개</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        :root {
+            --accent-color: #16a34a;
+        }
+
+        /* 검색하거나 즐겨찾기만 볼 때는 접힌 카드 안의 결과도 보여준다. */
+        body:has(#searchInput:not(:placeholder-shown)) .card.collapsed .shortcut-list,
+        body:has(.favorites-toggle[aria-pressed="true"]) .card.collapsed .shortcut-list {
+            display: block;
+        }
+
+        @media print {
+
+            header,
+            footer,
+            .search-bar {
+                display: none !important;
+            }
+
+            body {
+                padding-top: 0;
+            }
+
+            main {
+                columns: 2 !important;
+                padding: 0;
+            }
+
+            .card {
+                break-inside: avoid;
+                border: 1px solid #eee;
+            }
+        }
+    </style>
+<link rel="apple-touch-icon" sizes="180x180" href="../mobile-icons/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../mobile-icons/icon-192.png">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="brand">
+                <div class="logo">AI</div>
+                <h1>AI 프롬프트 <small style="font-size:0.8rem;font-weight:400;">ChatGPT 등</small></h1>
+            </div>
+            <nav class="app-tabs">
+                <a href="index.html" class="app-tab">Excel (Win)</a>
+                <a href="ppt.html" class="app-tab">PowerPoint</a>
+                <a href="sheets.html" class="app-tab">Google Sheets</a>
+                <a href="md.html" class="app-tab">Markdown</a>
+                <a href="google.html" class="app-tab">Google Search</a>
+                <a href="chrome.html" class="app-tab">Chrome</a>
+                <a href="win.html" class="app-tab">Windows OS</a>
+                <a href="powertoys.html" class="app-tab">PowerToys</a>
+                <a href="cad.html" class="app-tab">AutoCAD</a>
+                <a href="symbols.html" class="app-tab">특수문자</a>
+                <a href="xg5000.html" class="app-tab">XG5000</a>
+                <a href="claude.html" class="app-tab">Claude Code</a>
+                <a href="terminal.html" class="app-tab">Terminal</a>
+                <a href="github.html" class="app-tab">GitHub</a>
+                <a href="codex.html" class="app-tab">Codex</a>
+                <a href="si.html" class="app-tab">SI 규칙</a>
+                <a href="prompts.html" class="app-tab active">AI 프롬프트</a>
+            </nav>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="프롬프트 검색 (예: 요약, 도면)" aria-label="프롬프트 검색"
+                    autocomplete="off">
+                <kbd>/</kbd>
+            </div>
+            <div class="actions">
+                <button onclick="window.print()"
+                    style="padding: 8px 16px; border-radius: 8px; border: 1px solid #e2e8f0; background: white; cursor: pointer; font-size: 0.875rem; font-weight: 500;">
+                    🖨️ 인쇄하기
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <p style="max-width:1920px;margin:0 auto;padding:1rem 2rem;overflow-wrap:anywhere;">💡 공식 명령어가 아니라 AI가 단어 뜻을 짐작하는 방식입니다. <b>주제와 원하는 형식을 함께</b> 쓰세요. 예: <b>/comparison 스크롤과 스크류 압축기를 효율·소음 기준 표로 비교</b>. 이미지는 "이미지로 만들어줘"를 붙입니다. Claude Code·Codex에서는 실제 명령으로 처리되므로 /를 빼고 쓰세요. 나머지는 제목을 누르거나 검색하면 보입니다.</p>
+
+    <main id="shortcutGrid">
+        <!-- JS로 채워짐 -->
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2024. Designed by Antigravity. Inspired by <b>Storyfox</b>.</p>
+        <p style="margin-top: 8px; opacity: 0.7;">자연어 단축 프롬프트 · 결과는 AI와 대화 내용에 따라 달라질 수 있습니다.</p>
+    
+        <div style="margin-top: 12px;">
+            <a href="https://github.com/LAZYGASS/personal-shortcut-cheatsheet/blob/master/md/prompts.md" target="_blank" style="display:inline-block; padding: 6px 12px; background: var(--kbd-bg); border: 1px solid var(--border-color); border-radius: 6px; color: var(--text-primary); text-decoration: none; font-size: 0.75rem; font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,0.05); transition: all 0.2s;">
+                📄 마크다운 소스 파일 다운로드 / 보기
+            </a>
+        </div>
+    </footer>
+
+    <script src="../js/shortcut-search.js"></script>
+    <script src="../js/prompts.js"></script>
+    <script src="../js/known.js"></script>
+    <script src="../js/shortcut-tools.js"></script>
+    <script src="../js/enhance.js"></script>
+</body>
+
+</html>

@@ -24,6 +24,7 @@
 | Claude Code | Claude Code CLI 단축키 (한국어) |
 | Terminal | 터미널/셸 명령어, VS Code에서 npm 등으로 프로젝트 실행하는 방법 |
 | GitHub | Git / GitHub 사용법 |
+| AI 프롬프트 | ChatGPT 등에 쓰는 단축 프롬프트 100개(추천 5개만 펼침, 나머지는 접힘·검색 가능) |
 
 ## ✨ 기능 (Features)
 
