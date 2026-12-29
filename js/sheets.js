@@ -4,6 +4,7 @@ const sheetsShortcuts = [
         color: "#0F9D58", // Sheets Green
         icon: "⭐",
         items: [
+            { desc: "눈금선 표시/숨기기", keys: ["보기 > 표시 > 눈금선"] },
             { desc: "열 선택", keys: ["Ctrl", "Space"] },
             { desc: "행 선택", keys: ["Shift", "Space"] },
             { desc: "모두 선택", keys: ["Ctrl", "A"] },

@@ -5,6 +5,7 @@ const winShortcuts = [
         icon: "⚙️",
         items: [
             { desc: "파일 탐색기 열기", keys: ["Win", "E"] },
+            { desc: "선택한 파일/폴더 경로 복사 (탐색기)", keys: ["Ctrl", "Shift", "C"] },
             { desc: "Windows 설정 열기", keys: ["Win", "I"] },
             { desc: "PC 잠금 (화면 잠금)", keys: ["Win", "L"] },
             { desc: "대화 상자 열기 (실행)", keys: ["Win", "R"] },
@@ -31,7 +32,7 @@ const winShortcuts = [
         color: "#7FBA00", // Microsoft Green
         icon: "📌",
         items: [
-            { desc: "고정된 앱 순서대로 실행", keys: ["Win", "1~9"] },
+            { desc: "작업 표시줄 고정 앱을 위치 순서대로 실행", keys: ["Win", "1~9"] },
             { desc: "작업 표시줄 앱 전환", keys: ["Win", "T"] }
         ]
     },

@@ -4,6 +4,7 @@ const shortcuts = [
         color: "#1d6f42",
         icon: "⭐",
         items: [
+            { desc: "눈금선 표시/숨기기", keys: ["Alt", "W", "V", "G"] },
             { desc: "가운데 정렬", keys: ["Alt", "H", "A", "C"] },
             { desc: "모든 테두리 그리기", keys: ["Alt", "H", "B", "A"] },
             { desc: "테두리 색상(회색) 변경", keys: ["Alt", "H", "B", "I"] },

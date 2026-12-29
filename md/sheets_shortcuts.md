@@ -4,6 +4,7 @@
 
 | 설명 (Description) | 단축키 / 문법 (Shortcut) |
 |:---|:---|
+| 눈금선 표시/숨기기 | `보기 > 표시 > 눈금선` (단축키 없음) |
 | 열 선택 | `Ctrl + Space` |
 | 행 선택 | `Shift + Space` |
 | 모두 선택 | `Ctrl + A` |

@@ -1,5 +1,10 @@
 # TODO
 
+## 눈금선·경로 복사 항목 반영
+
+- [x] R8-27 | Excel·Google Sheets 눈금선 표시/숨기기 추가 | js/app.js, js/sheets.js, md/ | 증거: Edge 1440px·390px에서 표시·검색 및 가로 넘침 없음 확인
+- [x] R8-28 | Windows 탐색기 경로 복사 추가, 고정 앱 실행 설명 명확화 | js/win.js, md/win_shortcuts.md | 증거: Edge 1440px·390px에서 표시·키 조합 검색 확인
+
 ## Excel 새 창으로 보기
 
 - [ ] R8-25 | 같은 파일을 새 창으로 보는 단축키 추가 | js/app.js, md/excel_shortcuts.md | 두 파일에 Alt → W → N 반영. JS 문법·diff 확인, 브라우저 연결 불가로 실제 화면·검색 미검증
