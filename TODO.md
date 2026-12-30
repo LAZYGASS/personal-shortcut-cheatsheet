@@ -1,5 +1,9 @@
 # TODO
 
+## 우클릭 메뉴·터미널 열기
+
+- [x] R8-32 | 폴더에서 터미널 열기, "추가 옵션 표시" 없이 전체 메뉴 여는 방법 추가 | js/win.js, md/win_shortcuts.md, README.md | 증거: Edge 1440px·390px에서 카드 1개·5개 항목 표시, 검색 및 가로 넘침 없음 확인
+
 ## AI 프롬프트
 
 - [x] R8-30 | 단축 프롬프트 100개 저장, 화면에는 추천 5개만 표시 | html/prompts.html, js/prompts.js, md/prompts.md | 증거: Edge 1440px·390px에서 첫 화면 5개, 접힌 100개 검색·펼침 유지·즐겨찾기 확인

@@ -14,6 +14,19 @@ const winShortcuts = [
         ]
     },
     {
+        // Windows 11은 우클릭 첫 메뉴에 일부 항목만 보여 주므로 전체 메뉴를 바로 여는 방법을 함께 둔다.
+        category: "우클릭 메뉴·터미널 열기 (Context Menu & Terminal)",
+        color: "#0F766E",
+        icon: "🖱️",
+        items: [
+            { desc: "폴더에서 터미널 열기 (폴더 우클릭 후 선택)", keys: ["터미널에서 열기"] },
+            { desc: "보고 있는 폴더에서 터미널 열기 (탐색기 주소창에 입력 후 Enter)", keys: ["wt -d ."] },
+            { desc: "\"추가 옵션 표시\" 없이 전체 메뉴 바로 열기", keys: ["Shift", "우클릭"] },
+            { desc: "전체 메뉴를 키보드로 열기 (파일 선택 후)", keys: ["Shift", "F10"] },
+            { desc: "터미널 항목이 없을 때 폴더에서 \"여기에 PowerShell 창 열기\" 찾기", keys: ["Shift", "우클릭"] }
+        ]
+    },
+    {
         category: "창 관리 (Window Management)",
         color: "#F25022", // Microsoft Orange
         icon: "🖥️",
